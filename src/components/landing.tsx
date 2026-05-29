@@ -267,7 +267,7 @@ export function StatsSection() {
   );
 }
 
-export function CtaSection() {
+export function CtaSection({ onGetStarted }: { onGetStarted?: () => void }) {
   return (
     <section className="relative min-h-screen py-24 sm:py-32 flex items-center justify-center sticky top-0 bg-gradient-to-b from-[#092c5c] to-[#041226] rounded-t-[2.5rem] sm:rounded-t-[3.5rem] shadow-[-20px_0_50px_rgba(9,44,92,0.98)] z-50 overflow-hidden">
       {/* Subtle grid background */}
@@ -306,7 +306,7 @@ export function CtaSection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="flex justify-center"
         >
-          <button className="px-10 py-4.5 rounded-full bg-gradient-to-r from-[#ffcc00] to-[#ffd900] text-[#092c5c] font-black hover:from-[#ffd900] hover:to-[#ffe53b] transition-all duration-300 hover:scale-[1.03] shadow-[0_0_20px_rgba(255,204,0,0.35)] hover:shadow-[0_0_30px_rgba(255,204,0,0.55)] cursor-pointer text-base uppercase tracking-wider">
+          <button onClick={onGetStarted} className="px-10 py-4.5 rounded-full bg-gradient-to-r from-[#ffcc00] to-[#ffd900] text-[#092c5c] font-black hover:from-[#ffd900] hover:to-[#ffe53b] transition-all duration-300 hover:scale-[1.03] shadow-[0_0_20px_rgba(255,204,0,0.35)] hover:shadow-[0_0_30px_rgba(255,204,0,0.55)] cursor-pointer text-base uppercase tracking-wider">
             Get Started
           </button>
         </motion.div>
