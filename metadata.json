@@ -1,0 +1,8 @@
+{
+  "name": "SENSAI",
+  "description": "Nexus AI is an AI-driven career intelligence and portfolio platform designed to bridge the gap between student skills and real-world industry opportunities. The platform transforms fragmented academic achievements, resumes, projects, certifications, and GitHub profiles into a unified intelligent career ecosystem. By analyzing technical skills, project experience, certifications, and career interests, Nexus AI generates personalized career insights, industry match scores, skill-gap analysis, and dynamic learning roadmaps, acting as a personal career co-pilot for students and fresh graduates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
